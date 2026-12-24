@@ -1,0 +1,16 @@
+{
+"name": "/Volumes/Work/13.GIT/election-maps/static/ke/tiles/st",
+"description": "/Volumes/Work/13.GIT/election-maps/static/ke/tiles/st",
+"version": "2",
+"minzoom": "4",
+"maxzoom": "11",
+"center": "36.826172,-1.318242,11",
+"bounds": "33.910500,-4.679700,41.910600,5.467000",
+"antimeridian_adjusted_bounds": "33.910500,-4.679700,41.910600,5.467000",
+"type": "overlay",
+"strategies": "[{},{},{},{},{\"tiny_polygons\":4202},{\"tiny_polygons\":1332},{\"tiny_polygons\":626},{\"tiny_polygons\":411},{\"tiny_polygons\":290},{\"tiny_polygons\":148},{\"tiny_polygons\":68},{\"tiny_polygons\":32}]",
+"format": "pbf",
+"generator": "tippecanoe v2.79.0",
+"generator_options": "tippecanoe -e /Volumes/Work/13.GIT/election-maps/static/ke/tiles/st -l st -Z4 -z11 '--use-attribute-for-id=id' --no-feature-limit --no-tile-size-limit --no-tile-compression --detect-shared-borders --no-tile-stats --force --quiet -x name -x code /Volumes/Work/13.GIT/election-maps/static/ke/stations.geojson",
+"json": "{\"vector_layers\":[{\"id\":\"st\",\"description\":\"\",\"minzoom\":4,\"maxzoom\":11,\"fields\":{\"district\":\"String\",\"margin\":\"Number\",\"mun\":\"String\",\"p_Odinga\":\"Number\",\"p_Ruto\":\"Number\",\"p_Waihiga\":\"Number\",\"p_Wajackoyah\":\"Number\",\"province\":\"String\",\"share\":\"Number\",\"streams\":\"Number\",\"total\":\"Number\",\"winner\":\"String\"}}]}"
+}

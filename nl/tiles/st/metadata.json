@@ -1,0 +1,16 @@
+{
+"name": "/Volumes/Work/13.GIT/election-maps/static/nl/tiles/st",
+"description": "/Volumes/Work/13.GIT/election-maps/static/nl/tiles/st",
+"version": "2",
+"minzoom": "5",
+"maxzoom": "12",
+"center": "4.877930,52.348755,12",
+"bounds": "3.358380,50.750370,7.227500,53.554050",
+"antimeridian_adjusted_bounds": "3.358380,50.750370,7.227500,53.554050",
+"type": "overlay",
+"strategies": "[{},{},{},{},{},{\"tiny_polygons\":598},{\"tiny_polygons\":190},{\"tiny_polygons\":114},{\"tiny_polygons\":71},{\"tiny_polygons\":41},{\"tiny_polygons\":35},{\"tiny_polygons\":27},{\"tiny_polygons\":13}]",
+"format": "pbf",
+"generator": "tippecanoe v2.79.0",
+"generator_options": "tippecanoe -e /Volumes/Work/13.GIT/election-maps/static/nl/tiles/st -l st -Z5 -z12 '--use-attribute-for-id=id' --no-feature-limit --no-tile-size-limit --no-tile-compression --detect-shared-borders --no-tile-stats --force --quiet -x name /Volumes/Work/13.GIT/election-maps/static/nl/stations.geojson",
+"json": "{\"vector_layers\":[{\"id\":\"st\",\"description\":\"\",\"minzoom\":5,\"maxzoom\":12,\"fields\":{\"district\":\"String\",\"margin\":\"Number\",\"mun\":\"String\",\"p_50PLUS\":\"Number\",\"p_BBB\":\"Number\",\"p_BIJ1\":\"Number\",\"p_BVNL\":\"Number\",\"p_CDA\":\"Number\",\"p_CU\":\"Number\",\"p_D66\":\"Number\",\"p_DENK\":\"Number\",\"p_De Linie\":\"Number\",\"p_ELLECT\":\"Number\",\"p_FNP\":\"Number\",\"p_FvD\":\"Number\",\"p_GL-PvdA\":\"Number\",\"p_JA21\":\"Number\",\"p_LP\":\"Number\",\"p_NL PLAN\":\"Number\",\"p_NSC\":\"Number\",\"p_PVV\":\"Number\",\"p_Piraten\":\"Number\",\"p_PvdD\":\"Number\",\"p_PvdR\":\"Number\",\"p_SGP\":\"Number\",\"p_SP\":\"Number\",\"p_VVD\":\"Number\",\"p_Volt\":\"Number\",\"p_Vrij Verbond\":\"Number\",\"p_VvD\":\"Number\",\"share\":\"Number\",\"total\":\"Number\",\"winner\":\"String\"}}]}"
+}

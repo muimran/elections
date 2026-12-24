@@ -1,0 +1,1 @@
+export const env={"PUBLIC_MAPBOX_ACCESS_TOKEN":"pk.eyJ1IjoiaW1yYW5kYXRhIiwiYSI6ImNtbjBvN2FtZDBjNW8ycHNqb3FyczVxZWoifQ.DkS1CVWC0jEniRSfesUvCw","PUBLIC_API_BASE_URL":"https://bd-election-2026-api.imran271828.workers.dev"}
